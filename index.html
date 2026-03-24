@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RSVP Brand Guidelines 2026</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --green-deep:    #1D4D2A;
+    --green-primary: #2E6B3E;
+    --green-mid:     #4A8C5C;
+    --green-light:   #A8C9B0;
+    --green-pale:    #EAF2EC;
+    --slate:         #3D5A73;
+    --slate-light:   #6B8FA8;
+    --slate-pale:    #E8EFF4;
+    --caramel:       #A67C52;
+    --caramel-light: #C49A6C;
+    --amber:         #A67C52;
+    --amber-light:   #C49A6C;
+    --cream:         #F7F4EE;
+    --warm-white:    #FDFCFA;
+    --ink:           #1A1A18;
+    --ink-mid:       #4A4A46;
+    --ink-light:     #9A9A94;
+    --rule:          #DDD9D0;
+    --font-display:  'Playfair Display', Georgia, serif;
+    --font-body:     'DM Sans', system-ui, sans-serif;
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--cream);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: var(--green-deep);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 48px;
+    height: 56px;
+  }
+  .nav-brand {
+    font-family: var(--font-display);
+    font-size: 18px;
+    color: var(--warm-white);
+    letter-spacing: 0.04em;
+  }
+  .nav-brand span { color: var(--amber-light); }
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--green-light);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--warm-white); }
+
+  /* ── SECTIONS ── */
+  .section {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 96px 48px;
+  }
+
+  .section + .section {
+    border-top: 1px solid var(--rule);
+  }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--green-deep);
+    padding: 140px 48px 100px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.06);
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -120px; right: 80px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.04);
+  }
+  .hero-inner {
+    max-width: 1100px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber-light);
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-family: var(--font-display);
+    font-size: clamp(42px, 5vw, 68px);
+    font-weight: 700;
+    color: var(--warm-white);
+    line-height: 1.1;
+    max-width: 700px;
+    margin-bottom: 28px;
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--green-light);
+  }
+  .hero-sub {
+    font-size: 17px;
+    color: rgba(255,255,255,0.55);
+    max-width: 520px;
+    line-height: 1.7;
+    margin-bottom: 48px;
+  }
+  .hero-meta {
+    display: flex;
+    gap: 40px;
+  }
+  .hero-meta-item {
+    border-left: 2px solid var(--green-mid);
+    padding-left: 16px;
+  }
+  .hero-meta-item .label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--green-light);
+    margin-bottom: 4px;
+  }
+  .hero-meta-item .value {
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 16px;
+  }
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--green-deep);
+    margin-bottom: 16px;
+  }
+  .section-desc {
+    font-size: 16px;
+    color: var(--ink-mid);
+    max-width: 600px;
+    line-height: 1.7;
+    margin-bottom: 56px;
+  }
+
+  /* ── POSITIONING ── */
+  .positioning-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--rule);
+    border: 1px solid var(--rule);
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 48px;
+  }
+  .pos-card {
+    background: var(--warm-white);
+    padding: 36px;
+  }
+  .pos-card.featured {
+    background: var(--green-deep);
+    grid-column: 1 / -1;
+  }
+  .pos-card-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 12px;
+  }
+  .pos-card.featured .pos-card-label { color: var(--green-light); }
+  .pos-card-text {
+    font-family: var(--font-display);
+    font-size: 22px;
+    line-height: 1.35;
+    color: var(--ink);
+  }
+  .pos-card.featured .pos-card-text {
+    font-size: 28px;
+    color: var(--warm-white);
+  }
+  .pos-card-sub {
+    margin-top: 12px;
+    font-size: 14px;
+    color: var(--ink-mid);
+    line-height: 1.65;
+  }
+  .pos-card.featured .pos-card-sub { color: rgba(255,255,255,0.5); }
+
+  .pivot-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 32px;
+  }
+  .pivot-table th {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    text-align: left;
+    padding: 0 0 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .pivot-table td {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--rule);
+    font-size: 15px;
+  }
+  .pivot-table td:first-child { color: var(--ink-mid); padding-right: 48px; text-decoration: line-through; }
+  .pivot-table td:last-child { color: var(--green-deep); font-weight: 500; }
+  .arrow { color: var(--amber); padding: 0 24px; }
+
+  /* ── COLOR ── */
+  .color-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 48px;
+  }
+  .color-swatch {
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid var(--rule);
+  }
+  .color-block {
+    height: 100px;
+  }
+  .color-info {
+    background: var(--warm-white);
+    padding: 14px 16px;
+  }
+  .color-name {
+    font-weight: 600;
+    font-size: 13px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  .color-hex {
+    font-size: 11px;
+    font-family: 'Courier New', monospace;
+    color: var(--ink-light);
+    margin-bottom: 4px;
+  }
+  .color-use {
+    font-size: 11px;
+    color: var(--ink-mid);
+    line-height: 1.4;
+  }
+  .color-badge {
+    display: inline-block;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: 20px;
+    margin-bottom: 6px;
+  }
+  .badge-primary { background: var(--green-pale); color: var(--green-deep); }
+  .badge-secondary { background: #F5EDE0; color: var(--caramel); }
+  .badge-neutral { background: #F0EDE8; color: var(--ink-mid); }
+  .badge-forbidden { background: #FEE8E8; color: #C0392B; }
+
+  /* ── TYPOGRAPHY ── */
+  .type-stack { display: flex; flex-direction: column; gap: 32px; }
+  .type-row {
+    display: grid;
+    grid-template-columns: 1fr 240px;
+    gap: 32px;
+    align-items: start;
+    padding-bottom: 32px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .type-sample { }
+  .type-meta { padding-top: 6px; }
+  .type-meta-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ink-light);
+    margin-bottom: 8px;
+  }
+  .type-meta-value {
+    font-size: 13px;
+    color: var(--ink-mid);
+    line-height: 1.7;
+  }
+  .type-meta-value strong { color: var(--ink); display: block; margin-bottom: 2px; }
+
+  .t-display {
+    font-family: var(--font-display);
+    font-size: 52px;
+    font-weight: 700;
+    line-height: 1.05;
+    color: var(--green-deep);
+  }
+  .t-h1 {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.15;
+    color: var(--green-deep);
+  }
+  .t-h2 {
+    font-family: var(--font-display);
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--ink);
+  }
+  .t-eyebrow {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--amber);
+  }
+  .t-body { font-size: 16px; color: var(--ink-mid); line-height: 1.7; max-width: 560px; }
+  .t-small { font-size: 13px; color: var(--ink-light); line-height: 1.6; }
+
+  /* ── VOICE ── */
+  .voice-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    margin-bottom: 48px;
+  }
+  .voice-card {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 28px 32px;
+  }
+  .voice-card.voice-do { border-top: 3px solid var(--green-primary); }
+  .voice-card.voice-dont { border-top: 3px solid #E05C5C; }
+  .voice-card-header {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .voice-do .voice-card-header { color: var(--green-primary); }
+  .voice-dont .voice-card-header { color: #E05C5C; }
+  .voice-item {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 14px;
+    align-items: flex-start;
+  }
+  .voice-item:last-child { margin-bottom: 0; }
+  .voice-bullet {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 2px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    font-weight: 700;
+    color: white;
+  }
+  .voice-do .voice-bullet { background: var(--green-primary); }
+  .voice-dont .voice-bullet { background: #E05C5C; }
+  .voice-text { font-size: 14px; color: var(--ink-mid); line-height: 1.55; }
+
+  .example-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    background: var(--rule);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 40px;
+  }
+  .example-side {
+    background: var(--warm-white);
+    padding: 28px 32px;
+  }
+  .example-side.wrong { background: #FFF8F8; }
+  .example-tag {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+  }
+  .example-side.wrong .example-tag { color: #C0392B; }
+  .example-side.right .example-tag { color: var(--green-primary); }
+  .example-text {
+    font-size: 15px;
+    line-height: 1.7;
+    color: var(--ink-mid);
+    font-style: italic;
+  }
+
+  /* ── LOGO ── */
+  .logo-rules {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-bottom: 48px;
+  }
+  .logo-rule-card {
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .logo-rule-card.forbidden { border-color: #F5C6C6; }
+  .logo-demo {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--warm-white);
+    position: relative;
+  }
+  .logo-demo.dark { background: var(--green-deep); }
+  .logo-demo.pale { background: var(--green-pale); }
+  .logo-demo.wrong-bg { background: #E8F0FE; }
+  .logo-demo.wrong-stretch { background: var(--cream); }
+  .forbidden-x {
+    position: absolute;
+    top: 8px; right: 8px;
+    width: 22px; height: 22px;
+    background: #E05C5C;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .logo-mark {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    color: var(--green-deep);
+  }
+  .logo-mark.on-dark { color: var(--warm-white); }
+  .logo-mark.wrong-color { color: #3B5BDB; }
+  .logo-mark.wrong-scale {
+    font-size: 14px;
+  }
+  .logo-rule-label {
+    background: var(--warm-white);
+    padding: 12px 16px;
+    font-size: 12px;
+    color: var(--ink-mid);
+    border-top: 1px solid var(--rule);
+  }
+  .logo-rule-card.forbidden .logo-rule-label { background: #FFF5F5; border-top-color: #F5C6C6; }
+
+  /* ── APPLICATION ── */
+  .application-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+  .app-card {
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--rule);
+  }
+  .app-preview {
+    padding: 32px;
+    min-height: 200px;
+  }
+  .app-meta {
+    padding: 16px 24px;
+    background: var(--warm-white);
+    border-top: 1px solid var(--rule);
+    font-size: 12px;
+    color: var(--ink-mid);
+  }
+  .app-meta strong { color: var(--ink); display: block; margin-bottom: 2px; font-size: 13px; }
+
+  /* email preview */
+  .email-preview {
+    background: white;
+    border-radius: 8px;
+    padding: 24px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #333;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .email-preview-header {
+    border-bottom: 2px solid var(--green-deep);
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .email-logo-dot {
+    width: 32px; height: 32px;
+    background: var(--green-deep);
+    border-radius: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: var(--font-display);
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .email-brand-name { font-weight: 600; font-size: 13px; color: var(--green-deep); }
+  .email-preview h4 { font-size: 15px; color: var(--green-deep); margin-bottom: 8px; }
+  .email-preview p { color: #555; margin-bottom: 12px; font-size: 13px; }
+  .email-cta {
+    display: inline-block;
+    background: var(--green-deep);
+    color: white;
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 500;
+    text-decoration: none;
+    margin-top: 4px;
+  }
+
+  /* business card preview */
+  .bcard-preview {
+    background: var(--green-deep);
+    border-radius: 8px;
+    padding: 24px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    min-height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .bcard-preview::before {
+    content: '';
+    position: absolute;
+    bottom: -30px; right: -30px;
+    width: 120px; height: 120px;
+    border-radius: 50%;
+    border: 1px solid rgba(255,255,255,0.08);
+  }
+  .bcard-logo { font-family: var(--font-display); font-size: 20px; font-weight: 700; color: white; }
+  .bcard-tagline { font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green-light); margin-top: 4px; }
+  .bcard-name { font-weight: 600; font-size: 14px; color: white; margin-bottom: 3px; }
+  .bcard-title { font-size: 11px; color: var(--green-light); margin-bottom: 8px; }
+  .bcard-contact { font-size: 11px; color: rgba(255,255,255,0.55); line-height: 1.6; }
+  .bcard-accent { width: 32px; height: 2px; background: var(--amber-light); margin: 12px 0; }
+
+  /* social post */
+  .social-preview {
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .social-img {
+    height: 90px;
+    background: var(--green-deep);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .social-img-text {
+    font-family: var(--font-display);
+    font-size: 18px;
+    color: white;
+    text-align: center;
+    line-height: 1.3;
+    padding: 0 20px;
+  }
+  .social-img-text span { color: var(--green-light); font-style: italic; }
+  .social-body { padding: 14px; }
+  .social-handle { font-size: 11px; font-weight: 600; color: var(--green-deep); margin-bottom: 6px; }
+  .social-copy { font-size: 12px; color: #555; line-height: 1.5; }
+
+  /* trade show badge */
+  .badge-preview {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+  }
+  .name-badge {
+    background: var(--green-deep);
+    border-radius: 8px;
+    padding: 20px 28px;
+    text-align: center;
+    width: 100%;
+    max-width: 240px;
+  }
+  .name-badge-org { font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--green-light); margin-bottom: 6px; }
+  .name-badge-name { font-family: var(--font-display); font-size: 22px; color: white; font-weight: 700; }
+  .name-badge-title { font-size: 11px; color: rgba(255,255,255,0.6); margin-top: 4px; }
+  .name-badge-stripe { height: 3px; background: var(--amber-light); margin: 10px -28px -20px; border-radius: 0 0 8px 8px; }
+
+  /* ── RULES BLOCK ── */
+  .rules-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .rule-card {
+    background: var(--warm-white);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    padding: 24px 28px;
+  }
+  .rule-card-num {
+    font-family: var(--font-display);
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--green-pale);
+    line-height: 1;
+    margin-bottom: 10px;
+  }
+  .rule-card h4 {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--green-deep);
+    margin-bottom: 8px;
+  }
+  .rule-card p { font-size: 13px; color: var(--ink-mid); line-height: 1.6; }
+
+  /* ── FOOTER ── */
+  .doc-footer {
+    background: var(--ink);
+    padding: 48px;
+    text-align: center;
+  }
+  .doc-footer p {
+    font-size: 12px;
+    color: rgba(255,255,255,0.3);
+    line-height: 1.8;
+  }
+  .doc-footer strong { color: rgba(255,255,255,0.6); }
+
+  /* ── UTILITY ── */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--rule);
+    margin: 48px 0;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    padding: 3px 10px;
+    border-radius: 20px;
+    background: var(--green-pale);
+    color: var(--green-deep);
+    margin-bottom: 32px;
+  }
+
+  @media (max-width: 768px) {
+    .color-grid { grid-template-columns: repeat(2, 1fr); }
+    .voice-grid, .application-grid, .logo-rules, .positioning-grid { grid-template-columns: 1fr; }
+    .type-row { grid-template-columns: 1fr; }
+    .example-comparison { grid-template-columns: 1fr; }
+    .rules-grid { grid-template-columns: 1fr; }
+    .pos-card.featured { grid-column: 1; }
+    nav { padding: 0 24px; }
+    .nav-links { display: none; }
+    .section { padding: 64px 24px; }
+    .hero { padding: 100px 24px 64px; }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-brand">RSVP <span>Brand Guidelines</span></div>
+  <ul class="nav-links">
+    <li><a href="#positioning">Positioning</a></li>
+    <li><a href="#color">Color</a></li>
+    <li><a href="#typography">Typography</a></li>
+    <li><a href="#voice">Voice</a></li>
+    <li><a href="#applications">Applications</a></li>
+    <li><a href="#rules">Rules</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">Relief Services for Veterinary Practitioners</div>
+    <h1>Our brand is<br><em>the promise</em><br>we make.</h1>
+    <p class="hero-sub">This document is the single source of truth for how RSVP looks, speaks, and shows up — at trade shows, in emails, on social media, and everywhere in between.</p>
+    <div class="hero-meta">
+      <div class="hero-meta-item">
+        <div class="label">Version</div>
+        <div class="value">2026 — V1</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="label">Effective</div>
+        <div class="value">March 2026</div>
+      </div>
+      <div class="hero-meta-item">
+        <div class="label">Owner</div>
+        <div class="value">Marketing & IT Development</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- POSITIONING -->
+<div id="positioning" class="section">
+  <div class="section-label">01 — Positioning</div>
+  <div class="section-title">Who we are,<br>in plain language.</div>
+  <p class="section-desc">Before anyone touches a color or writes a word, they need to understand what RSVP stands for. Every brand decision follows from this.</p>
+
+  <div class="positioning-grid">
+    <div class="pos-card featured">
+      <div class="pos-card-label">Core Brand Truth</div>
+      <div class="pos-card-text">RSVP is your reliable partner in veterinary relief — before, during, and after every shift.</div>
+      <div class="pos-card-sub">This is not a tagline. It's the operating principle behind every interaction.</div>
+    </div>
+    <div class="pos-card">
+      <div class="pos-card-label">What We Sell</div>
+      <div class="pos-card-text">Certainty. Not staffing hours.</div>
+      <div class="pos-card-sub">Clinics aren't buying time. They're buying the confidence that tomorrow won't fall apart. Lead with that.</div>
+    </div>
+    <div class="pos-card">
+      <div class="pos-card-label">What Sets Us Apart</div>
+      <div class="pos-card-text">Our people are the product. Our tools support them.</div>
+      <div class="pos-card-sub">Platforms sell speed. RSVP sells outcomes. Speed is only valuable until something goes wrong. That's when our value spikes.</div>
+    </div>
+  </div>
+
+  <table class="pivot-table">
+    <thead>
+      <tr>
+        <th>How others might describe us</th>
+        <th class="arrow"></th>
+        <th>How we describe ourselves</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Smaller</td>
+        <td class="arrow">→</td>
+        <td>Focused</td>
+      </tr>
+      <tr>
+        <td>Manual</td>
+        <td class="arrow">→</td>
+        <td>Intentional</td>
+      </tr>
+      <tr>
+        <td>Old-school</td>
+        <td class="arrow">→</td>
+        <td>Experienced</td>
+      </tr>
+      <tr>
+        <td>Less tech</td>
+        <td class="arrow">→</td>
+        <td>More human</td>
+      </tr>
+      <tr>
+        <td>Just an agency</td>
+        <td class="arrow">→</td>
+        <td>A partner with 30 years of proof</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- COLOR -->
+<div id="color" class="section">
+  <div class="section-label">02 — Color</div>
+  <div class="section-title">Color communicates<br>before words do.</div>
+  <p class="section-desc">RSVP's palette is rooted in deep green — professional, trustworthy, and distinctly ours. Amber adds warmth and humanity. These are the only colors approved for use in RSVP materials.</p>
+
+  <div style="background: var(--slate-pale); border-left: 3px solid var(--slate); border-radius: 8px; padding: 20px 24px; margin-bottom: 40px; font-size: 14px; color: var(--ink-mid); line-height: 1.7;">
+    <strong style="color: var(--slate); display: block; margin-bottom: 6px; font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase;">Why this palette</strong>
+    Forest green anchors trust, stability, and 30 years of earned credibility. Slate blue adds calm professionalism — the "you can count on us" quality that's core to RSVP's positioning. Caramel brings warmth and human relationship. Together: experienced and human. Not corporate cold, not startup playful.
+  </div>
+
+  <div class="color-grid">
+    <div class="color-swatch">
+      <div class="color-block" style="background:#1D4D2A;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-primary">Primary</div>
+        <div class="color-name">Forest Deep</div>
+        <div class="color-hex">#1D4D2A</div>
+        <div class="color-use">Primary backgrounds, headers, navigation, trade show booth elements</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#2E6B3E;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-primary">Primary</div>
+        <div class="color-name">Forest Mid</div>
+        <div class="color-hex">#2E6B3E</div>
+        <div class="color-use">Buttons, links, section accents, rule lines</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#A8C9B0;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-primary">Supporting</div>
+        <div class="color-name">Sage</div>
+        <div class="color-hex">#A8C9B0</div>
+        <div class="color-use">Subtext on dark backgrounds, decorative lines, supporting UI elements</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#EAF2EC;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-primary">Supporting</div>
+        <div class="color-name">Pale Sage</div>
+        <div class="color-hex">#EAF2EC</div>
+        <div class="color-use">Light backgrounds, card fills, subtle highlights</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#3D5A73;"></div>
+      <div class="color-info">
+        <div class="color-badge" style="background:#E8EFF4; color:#3D5A73;">Secondary</div>
+        <div class="color-name">Slate</div>
+        <div class="color-hex">#3D5A73</div>
+        <div class="color-use">Supporting headers, clinic-facing materials, data callouts, professional context</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#6B8FA8;"></div>
+      <div class="color-info">
+        <div class="color-badge" style="background:#E8EFF4; color:#3D5A73;">Secondary</div>
+        <div class="color-name">Slate Light</div>
+        <div class="color-hex">#6B8FA8</div>
+        <div class="color-use">Supporting text on light backgrounds, secondary UI elements</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#A67C52;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-secondary">Accent</div>
+        <div class="color-name">Caramel</div>
+        <div class="color-hex">#A67C52</div>
+        <div class="color-use">Eyebrow labels, callout rule stripes — use sparingly for warmth and humanity</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#C49A6C;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-secondary">Accent</div>
+        <div class="color-name">Caramel Light</div>
+        <div class="color-hex">#C49A6C</div>
+        <div class="color-use">Accent lines on dark backgrounds, badge stripes, highlights</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#F7F4EE;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-neutral">Neutral</div>
+        <div class="color-name">Cream</div>
+        <div class="color-hex">#F7F4EE</div>
+        <div class="color-use">Primary page background — warm, never stark white</div>
+      </div>
+    </div>
+    <div class="color-swatch">
+      <div class="color-block" style="background:#1A1A18; border: 1px solid #eee;"></div>
+      <div class="color-info">
+        <div class="color-badge badge-neutral">Neutral</div>
+        <div class="color-name">Ink</div>
+        <div class="color-hex">#1A1A18</div>
+        <div class="color-use">Body text. Never use pure black (#000000).</div>
+      </div>
+    </div>
+  </div>
+
+  <div style="background: var(--green-pale); border: 1px solid var(--green-light); border-radius: 10px; padding: 24px 28px; margin-bottom: 20px;">
+    <div style="font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: var(--green-deep); margin-bottom: 12px;">Color Pairing Guide</div>
+    <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
+      <div style="font-size: 13px; color: var(--ink-mid); line-height: 1.6;"><strong style="color:var(--ink); display:block; margin-bottom:4px;">Primary</strong>Forest Deep + Cream + Caramel<br><span style="font-size:12px;">Main brand identity, trade show, print</span></div>
+      <div style="font-size: 13px; color: var(--ink-mid); line-height: 1.6;"><strong style="color:var(--ink); display:block; margin-bottom:4px;">Professional</strong>Slate + Forest Mid + Pale Sage<br><span style="font-size:12px;">Clinic-facing materials, proposals, reports</span></div>
+      <div style="font-size: 13px; color: var(--ink-mid); line-height: 1.6;"><strong style="color:var(--ink); display:block; margin-bottom:4px;">Warm</strong>Forest Deep + Caramel Light + Cream<br><span style="font-size:12px;">DVM-facing materials, welcome emails, social</span></div>
+    </div>
+  </div>
+
+  <div style="background: #FFF5F5; border: 1px solid #F5C6C6; border-radius: 10px; padding: 24px 28px; display: flex; gap: 20px; align-items: flex-start;">
+    <div style="font-size: 22px;">🚫</div>
+    <div>
+      <div style="font-size: 13px; font-weight: 600; color: #C0392B; letter-spacing: 0.05em; margin-bottom: 6px;">NOT IN THE PALETTE</div>
+      <div style="font-size: 14px; color: #666; line-height: 1.65;">
+        Bright or electric blue, purple, red, yellow, and orange are not RSVP colors. The slate in this guide is a <em>muted, professional</em> blue-gray — it is not interchangeable with brighter blues. When in doubt, ask before printing or publishing.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TYPOGRAPHY -->
+<div id="typography" class="section">
+  <div class="section-label">03 — Typography</div>
+  <div class="section-title">Two typefaces.<br>Used with intention.</div>
+  <p class="section-desc">Playfair Display for anything that needs authority and warmth. DM Sans for everything functional and readable. Do not substitute these with Arial, Calibri, or whatever Google Docs defaults to.</p>
+
+  <div class="type-stack">
+    <div class="type-row">
+      <div class="type-sample"><div class="t-display">Reliable Partner.</div></div>
+      <div class="type-meta">
+        <div class="type-meta-label">Display Headline</div>
+        <div class="type-meta-value">
+          <strong>Playfair Display Bold</strong>
+          48–72px / Line-height 1.05<br>
+          Use for hero moments, slide titles, trade show headlines.
+        </div>
+      </div>
+    </div>
+    <div class="type-row">
+      <div class="type-sample"><div class="t-h1">The veterinary staffing<br>partner you can count on.</div></div>
+      <div class="type-meta">
+        <div class="type-meta-label">Heading 1</div>
+        <div class="type-meta-value">
+          <strong>Playfair Display SemiBold</strong>
+          32–42px / Line-height 1.15<br>
+          Use for section headings, landing page h1s, email subject treatments.
+        </div>
+      </div>
+    </div>
+    <div class="type-row">
+      <div class="type-sample"><div class="t-h2">When something goes sideways,<br>we step in.</div></div>
+      <div class="type-meta">
+        <div class="type-meta-label">Heading 2</div>
+        <div class="type-meta-value">
+          <strong>Playfair Display SemiBold</strong>
+          22–28px / Line-height 1.2<br>
+          Subheadings, card titles, feature callouts.
+        </div>
+      </div>
+    </div>
+    <div class="type-row">
+      <div class="type-sample"><div class="t-eyebrow">Relief Services for Veterinary Practitioners</div></div>
+      <div class="type-meta">
+        <div class="type-meta-label">Eyebrow / Label</div>
+        <div class="type-meta-value">
+          <strong>DM Sans SemiBold, All Caps</strong>
+          10–12px / Letter-spacing 0.15em<br>
+          Section labels, category tags, form field labels. Always Caramel (#A67C52).
+        </div>
+      </div>
+    </div>
+    <div class="type-row">
+      <div class="type-sample"><div class="t-body">We don't just connect you to clinics — we represent you. When a shift changes last minute, when a clinic is difficult, when something goes wrong, we step in. That's not marketing copy. It's what we actually do.</div></div>
+      <div class="type-meta">
+        <div class="type-meta-label">Body Text</div>
+        <div class="type-meta-value">
+          <strong>DM Sans Regular</strong>
+          15–16px / Line-height 1.65–1.7<br>
+          All paragraph text, email body, website copy.
+        </div>
+      </div>
+    </div>
+    <div class="type-row">
+      <div class="type-sample"><div class="t-small">Version 2026 · Draft for review with RSVP team · Not for distribution</div></div>
+      <div class="type-meta">
+        <div class="type-meta-label">Small / Caption</div>
+        <div class="type-meta-value">
+          <strong>DM Sans Regular</strong>
+          12–13px / Line-height 1.5<br>
+          Footnotes, captions, legal, metadata.
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- VOICE -->
+<div id="voice" class="section">
+  <div class="section-label">04 — Voice & Tone</div>
+  <div class="section-title">Sound like a<br>trusted colleague.</div>
+  <p class="section-desc">Every email, post, and event conversation is a brand impression. RSVP sounds like the most experienced, most approachable person in the room — not a corporate HR department, and not a tech startup.</p>
+
+  <div class="voice-grid">
+    <div class="voice-card voice-do">
+      <div class="voice-card-header">✓ Do</div>
+      <div class="voice-item"><div class="voice-bullet">✓</div><div class="voice-text"><strong>Lead with the person, not the transaction.</strong> Ask about their situation before explaining what RSVP does.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✓</div><div class="voice-text"><strong>Use "you" and be direct.</strong> "We'll find you coverage" not "RSVP provides staffing solutions."</div></div>
+      <div class="voice-item"><div class="voice-bullet">✓</div><div class="voice-text"><strong>Reference real outcomes.</strong> Schedule control. Fast pay. Coverage on short notice. Someone picks up the phone.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✓</div><div class="voice-text"><strong>Name your managers.</strong> "Monica will be your point of contact" is warmer and more credible than any brand statement.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✓</div><div class="voice-text"><strong>Acknowledge the hard parts.</strong> Relief work isn't perfect. Clinics have bad days. Say so — it builds trust.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✓</div><div class="voice-text"><strong>Use "work-life integration."</strong> That's what DVMs say. Not "work-life balance."</div></div>
+    </div>
+    <div class="voice-card voice-dont">
+      <div class="voice-card-header">✗ Don't</div>
+      <div class="voice-item"><div class="voice-bullet">✗</div><div class="voice-text"><strong>Don't call us an agency.</strong> We're a partner. "Agency" sounds like a vendor transaction.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✗</div><div class="voice-text"><strong>Don't say "gig work" or "temp."</strong> These words devalue the professionals we serve.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✗</div><div class="voice-text"><strong>Don't try to sound like Roo.</strong> Punchy startup copy doesn't fit who we are. We have 30 years of receipts.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✗</div><div class="voice-text"><strong>Don't use corporate jargon.</strong> "Synergize," "leverage," "innovative solutions" — none of it. Speak plainly.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✗</div><div class="voice-text"><strong>Don't overpromise on shift volume.</strong> Be honest about geographic availability. Trust is our brand.</div></div>
+      <div class="voice-item"><div class="voice-bullet">✗</div><div class="voice-text"><strong>Don't write "just" in a self-deprecating way.</strong> "We're just a small team" undercuts 30 years of earned credibility.</div></div>
+    </div>
+  </div>
+
+  <div class="example-comparison">
+    <div class="example-side wrong">
+      <div class="example-tag">✗ Sounds Wrong</div>
+      <p class="example-text">"RSVP leverages our innovative staffing platform to provide best-in-class relief solutions for veterinary practices of all sizes. Our seamless onboarding process ensures optimal placement efficiency."</p>
+    </div>
+    <div class="example-side right">
+      <div class="example-tag">✓ Sounds Right</div>
+      <p class="example-text">"When your vet calls out and you have a full schedule, the last thing you need is to spend your morning cold-calling. One conversation with us and we'll find you someone good — fast. We've been doing this for 30 years."</p>
+    </div>
+  </div>
+
+  <div style="margin-top: 32px; background: var(--green-pale); border-radius: 10px; padding: 28px 32px;">
+    <div class="section-label" style="margin-bottom: 12px;">Words We Use vs. Words We Avoid</div>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 24px;">
+      <div>
+        <div style="font-size: 12px; font-weight: 600; color: var(--green-deep); margin-bottom: 10px;">✓ Use These</div>
+        <div style="font-size: 14px; color: var(--ink-mid); line-height: 2;">Partner · Relief · Flexible · Concierge · Personal manager · Work-life integration · Support · Coverage · Advocacy · Certainty · Experienced · Relationship</div>
+      </div>
+      <div>
+        <div style="font-size: 12px; font-weight: 600; color: #C0392B; margin-bottom: 10px;">✗ Avoid These</div>
+        <div style="font-size: 14px; color: var(--ink-mid); line-height: 2;">Agency · Gig · Temp · Platform · Automated · Just (self-deprecating) · Synergy · Solutions · Seamless · Innovative · Best-in-class</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- APPLICATIONS -->
+<div id="applications" class="section">
+  <div class="section-label">05 — Brand Applications</div>
+  <div class="section-title">What RSVP looks like<br>in the world.</div>
+  <p class="section-desc">These examples show the brand in real contexts. When creating any material, start from an approved template — do not build from scratch.</p>
+
+  <div class="application-grid">
+    <div class="app-card">
+      <div class="app-preview" style="background: var(--cream);">
+        <div class="email-preview">
+          <div class="email-preview-header">
+            <div class="email-logo-dot">R</div>
+            <div class="email-brand-name">RSVP · Relief Services for Veterinary Practitioners</div>
+          </div>
+          <h4>Welcome, Dr. Martinez — let's get you set up.</h4>
+          <p>You're one step away from having a personal manager who'll handle the scheduling, the follow-ups, and the logistics — so you can focus on the work you actually love.</p>
+          <a href="#" class="email-cta">Complete Your Profile →</a>
+        </div>
+      </div>
+      <div class="app-meta"><strong>DVM Welcome Email</strong>Playfair Display heading · DM Sans body · Forest Deep CTA button · Cream background</div>
+    </div>
+
+    <div class="app-card">
+      <div class="app-preview" style="background: var(--green-pale);">
+        <div class="bcard-preview">
+          <div>
+            <div class="bcard-logo">RSVP</div>
+            <div class="bcard-tagline">Relief Services for Veterinary Practitioners</div>
+          </div>
+          <div>
+            <div class="bcard-accent"></div>
+            <div class="bcard-name">Robbyn Young</div>
+            <div class="bcard-title">DVM Manager · Florida</div>
+            <div class="bcard-contact">
+              robbyn.young@pattersonvet.com<br>
+              704-778-2777<br>
+              reliefvet.com
+            </div>
+          </div>
+          <div class="bcard-stripe"></div>
+        </div>
+      </div>
+      <div class="app-meta"><strong>Business Card</strong>Forest Deep background · Amber Light accent stripe · Sage subtext · Playfair Display name</div>
+    </div>
+
+    <div class="app-card">
+      <div class="app-preview" style="background: var(--cream);">
+        <div class="social-preview">
+          <div class="social-img">
+            <div class="social-img-text">When something<br>goes sideways,<br><span>we step in.</span></div>
+          </div>
+          <div class="social-body">
+            <div class="social-handle">@reliefvet</div>
+            <div class="social-copy">That's not a tagline — it's what we do. 30 years of showing up when it matters most. <span style="color: var(--green-primary);">#VeterinaryRelief #RSVP #ReliefVet</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="app-meta"><strong>Social Post</strong>Forest Deep image background · White display text · Sage accent quote · DM Sans caption</div>
+    </div>
+
+    <div class="app-card">
+      <div class="app-preview" style="background: var(--cream);">
+        <div class="badge-preview">
+          <div class="name-badge">
+            <div class="name-badge-org">RSVP · Relief Staffing Partner</div>
+            <div class="name-badge-name">Sabrina Sanchez</div>
+            <div class="name-badge-title">DVM Manager</div>
+            <div class="name-badge-stripe"></div>
+          </div>
+          <div style="font-size: 11px; color: var(--ink-mid); text-align: center; line-height: 1.6;">
+            Trade show name badge uses Forest Deep background,<br>Amber Light bottom stripe, Playfair Display name.
+          </div>
+        </div>
+      </div>
+      <div class="app-meta"><strong>Event Name Badge</strong>Forest Deep background · Amber Light stripe · No blue. No exceptions.</div>
+    </div>
+  </div>
+</div>
+
+<!-- RULES -->
+<div id="rules" class="section">
+  <div class="section-label">06 — Non-Negotiables</div>
+  <div class="section-title">If you remember<br>nothing else, remember these.</div>
+  <p class="section-desc">Brand consistency is not about being rigid. It's about being recognizable. These rules protect the trust we've built over 30 years.</p>
+
+  <div class="rules-grid">
+    <div class="rule-card">
+      <div class="rule-card-num">01</div>
+      <h4>Green is our color. Always.</h4>
+      <p>RSVP's primary color is Forest Deep green (#1D4D2A). If you're going to an event, you wear green. If you're making a slide, it uses green. There is no "but I don't look good in green." The brand comes first.</p>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-num">02</div>
+      <h4>No rogue materials.</h4>
+      <p>Do not create flyers, social posts, email headers, or any marketing asset without using an approved template or getting sign-off from Marketing. One brand, one voice, one standard.</p>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-num">03</div>
+      <h4>Always use an approved template.</h4>
+      <p>The template library exists so that no one has to start from scratch — and so nothing leaves our hands looking off-brand. If a template doesn't exist for your need, contact Anne before improvising.</p>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-num">04</div>
+      <h4>RSVP, not "rsvp" or "Rsvp."</h4>
+      <p>Our name is written RSVP — all caps, every time. The full name is Relief Services for Veterinary Practitioners. Use the full name on first reference in formal materials; RSVP is acceptable thereafter.</p>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-num">05</div>
+      <h4>Managers are not their own brand.</h4>
+      <p>Your personality is an asset — your individual visual style is not. A manager's emails, materials, and social content should be recognizably RSVP. You represent the brand, not the other way around.</p>
+    </div>
+    <div class="rule-card">
+      <div class="rule-card-num">06</div>
+      <h4>When in doubt, ask first.</h4>
+      <p>If you're unsure whether something is on-brand — a color choice, a headline, a campaign idea — ask Marketing before you publish or print. It takes 5 minutes and saves a lot of cleanup.</p>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<div class="doc-footer">
+  <p>
+    <strong>RSVP Brand Guidelines · Version 2026 · V1 Draft</strong><br>
+    Relief Services for Veterinary Practitioners · reliefvet.com · 800-256-4078<br>
+    For questions on brand standards, contact Anne Berry, Marketing & IT Development<br><br>
+    Draft prepared by Kyle Coats / Elsewhere — March 2026. For review with RSVP team.
+  </p>
+</div>
+
+</body>
+</html>
